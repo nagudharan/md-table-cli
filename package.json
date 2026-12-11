@@ -1,0 +1,47 @@
+{
+  "name": "md-table-cli",
+  "version": "1.0.0",
+  "description": "Convert CSV, TSV and JSON to Markdown tables, and align existing Markdown tables in README files. Zero dependencies.",
+  "type": "module",
+  "bin": {
+    "md-table": "bin/md-table.js"
+  },
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.11"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "markdown",
+    "markdown-table",
+    "csv",
+    "csv-to-markdown",
+    "json-to-markdown",
+    "tsv",
+    "table",
+    "formatter",
+    "readme",
+    "cli"
+  ],
+  "homepage": "https://markdowntoolsonline.com/markdown-table-generator",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nagudharan/md-table-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nagudharan/md-table-cli/issues"
+  },
+  "author": "Markdown Tools Online (https://markdowntoolsonline.com)",
+  "license": "MIT"
+}
